@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel ="stylesheet" href="userbook.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+<body>
+    <div class="header">
+        <div class="container">
+        <div class="logo">
+            <a href="index.html"><i class="fa-solid fa-store"></i></a>
+        </div>
+            <nav>
+                <ul class="sidebar">
+                    <li onclick="hideSidebar()"><a href="#"><i class="fa-solid fa-xmark"></i></a></li>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="menu.html">MENU</a></li>
+                    <li><a href="booking.html">RESERVATION</a></li>
+                    <li><a class="login" href="login.html">LOGIN</a></li>
+                </ul>
+                <ul>
+                    <li><a class="mobile" href="index.html">HOME</a></li>
+                    <li><a class="mobile" href="menu.html">MENU</a></li>
+                    <li><a class="mobile" href="booking.html">RESERVATION</a></li>
+                    <li><a class="mobile" href="login.html">LOGIN</a></li>
+                    <li class="menu-button" onclick="showSidebar()"><a href="#"><i class="fa-solid fa-bars"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <div>
+        <h1>Reservation management page</h1>
+        <div id="bookings"></div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+    <script src="userbook.js"></script>
+</body>
+</html>

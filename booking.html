@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="booking.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <div class="header">
+        <div class="container">
+        <div class="logo">
+            <a href="index.html"><i class="fa-solid fa-store"></i></a>
+        </div>
+            <nav>
+                <ul class="sidebar">
+                    <li onclick="hideSidebar()"><a href="#"><i class="fa-solid fa-xmark"></i></a></li>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="menu.html">MENU</a></li>
+                    <li><a href="booking.html">RESERVATION</a></li>
+                    <li><a class="contact" href="#social-icons">CONTACT</a></li>
+                    <li><a class="login" href="login.html">LOGIN</a></li>
+                </ul>
+                <ul>
+                    <li><a class="mobile" href="index.html">HOME</a></li>
+                    <li><a class="mobile" href="menu.html">MENU</a></li>
+                    <li><a class="mobile" href="booking.html">RESERVATION</a></li>
+                    <li><a class="mobile" href="#social-icons">CONTACT</a></li>
+                    <li><a class="mobile" href="login.html">LOGIN</a></li>
+                    <li class="menu-button" onclick="showSidebar()"><a href="#"><i class="fa-solid fa-bars"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+        <div class="content">
+            <h2><span>BOOK</span> YOUR TABLE NOW</h2>
+            <div class="header2">
+                <div class="card-content">
+                    <h3>RESERVATION</h3>
+                    <div class="form">
+                        <div class="form-row">
+                            <input type="text" id="name" name="name" placeholder="ชื่อ-นามสกุล">
+                            <input type="text" id="tel" name="tel" maxlength="10" placeholder="เบอร์โทร">
+                        </div>
+                        <div class="form-row">
+                            <select id="tb" name="tb">
+                                <option value="tb-select">โต๊ะที่</option>
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                                <option value="6">6</option>
+                                <option value="7">7</option>
+                            </select>
+                            <input type="date" id="date" name="date" placeholder="DATE">
+                            <select id="time" name="time">
+                                <option value="time-select">เวลา</option>
+                                <option value="10:00">10:00</option>
+                                <option value="11:30">11:30</option>
+                                <option value="13:00">13:00</option>
+                                <option value="14:30">14:30</option>
+                                <option value="16:00">16:00</option>
+                                <option value="17:30">17:30</option>
+                                <option value="19:00">19:00</option>
+                                <option value="20:30">20:30</option>
+                                <option value="22:00">22:00</option>
+                                <option value="23:30">23:30</option>
+                            </select>
+                         </div>
+                        <div class="form-row">
+                            <input type="number" name="people" placeholder="จำนวนกี่ท่าน ?" min="1">
+                            <button onclick="bookData()" class="button">
+                                จองเลย
+                            </button>
+                        </div>
+                    </div>
+                    <div>
+                        <a class="tbbook" href="userbook.html">
+                            ข้อมูลการจอง
+                        </a>
+                    </div>
+                    <div id="message" class="message"></div>
+                </div>
+            </div>
+        </div>
+        <section class="contact" id="social-icons">
+            <h1 class="heading"><span>CONTACT</span> US</h1>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/piyapong.piyapong.3939"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/pleum700?igsh=Nnp6YnV3MGRsZ3ho&utm_source=qr"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@piyapongpp?_t=ZS-8vCUmgTFCmW&_r=1"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="https://www.youtube.com/@%E0%B8%9B%E0%B8%B4%E0%B8%A2%E0%B8%B0%E0%B8%9E%E0%B8%87%E0%B8%A9%E0%B9%8C-%E0%B8%966%E0%B8%A0"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://github.com/piyapong9?tab=repositories"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </section>
+        <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+        <script src="booking.js"></script>
+</html>

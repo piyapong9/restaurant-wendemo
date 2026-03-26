@@ -1,0 +1,161 @@
+@font-face {
+    font-family: 'Kanit';
+    src: url('./Kanit/Kanit-Regular.ttf');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none; /* ลบกลมๆหน้าข้อความ ใน nav */
+}
+body {
+    font-family: 'Kanit';
+    margin: 0; padding: 0; /* ลบ margin และ padding ของ body */
+    box-sizing: border-box; /* ทำให้การจัดการขนาดของ box ง่ายขึ้น */
+    outline: none; border: none; /* ลบเส้นขอบ */
+    text-decoration: none; /* ลบเส้นใต้ */
+    transition: .2s linear; /* ทำให้เอฟเฟกต์ลื่นไหล */
+} 
+html{
+    scroll-behavior: smooth; /* ทำให้การเลื่อนลื่นไหล */
+    scroll-padding: 6rem; 
+}
+
+.container {
+    position: relative;
+    margin: 0% auto;
+    display: flex;
+    justify-content: space-between;   
+}
+
+nav ul{
+    padding-top: 10px;
+    padding-right: 10px;
+    align-items: center;
+    display: flex;
+    font-size: 20px;
+    justify-content: flex-end;
+}
+nav a{
+    color: #2C3930;
+    display: flex;
+    font-weight: 500;
+    flex-direction: column;
+    margin-left: 4px;
+    padding: 8px;
+    text-decoration: none;
+    text-align: center;
+    margin-right: 1rem;
+    transform: scale(1);
+    transition: transform 0.2s ease; /* ทำให้เอฟเฟกต์ลื่นไหล */
+}
+nav a:hover {
+    color: peru;
+    text-shadow: 0px 4px 6px rgba(56, 55, 55, 0.203);
+    transform: scale(1.1);
+}
+.sidebar{
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 250px;
+    z-index: 999; /* ทำให้ sidebar อยู่ด้านบนสุด */
+    background-color: rgba(255, 255, 255, 0.8); /* สีพื้นหลังโปร่งใส */
+    backdrop-filter: blur(10px); /* ทำให้พื้นหลังเบลอ */
+    box-shadow: 0px 4px 6px rgba(24, 24, 24, 0.135); /* เพิ่มเงา */
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+
+}
+.menu-button{
+    display: none;
+}
+.logo i{
+    display: inline-flex;
+    color: #2C3930;
+    font-size: 48px;
+    margin-bottom: 20px;
+    transform: scale(1);
+    transition: transform 0.2s ease; /* ทำให้เอฟเฟกต์ลื่นไหล */
+    padding: 10px 10px;
+    padding-bottom: 1px;
+}
+.logo i:hover {
+    color: peru;
+    transform: scale(1.1); /* ขยายขนาด 1.1 เท่า */
+    text-shadow: 0px 4px 6px rgba(48, 44, 44, 0.304);
+}
+
+h1 {
+    color: #2C3930;
+    font-size: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    margin-bottom: 20px;
+}
+table { 
+    width: 80%;
+    height: 20rem;
+    border-spacing: 0; /* ปรับให้ขอบเซลล์ชิดกัน */
+    border-radius: 6px;
+    overflow: hidden; /* ตัดขอบตาราง*/
+    box-shadow: 0px 4px 6px rgba(25, 25, 25, 0.447); /* เงา */
+    border:2px solid #000000;
+}
+.tr1 {
+    background-color: peru;
+    color: #2C3930; 
+    height: 3rem;
+}
+th{
+    padding: 10px;
+    text-align: center;
+}
+.tr2 {
+    background-color: #FFF0DC;
+}
+td {
+    padding: 10px;
+}
+.tr2:hover {
+    background-color: #a09f9e;
+}
+.edit {
+    padding: 2px;
+    transform: scale(1);
+    transition: transform 0.2s ease;
+}
+.edit:hover {
+    transform: scale(1.1); /* ขยายขนาด 1.1 เท่า */
+}
+.delete {
+    padding: 2px;
+    transform: scale(1);
+    transition: transform 0.2s ease;
+    background-color: rgb(221, 114, 114);
+}
+.delete:hover {
+    transform: scale(1.1); /* ขยายขนาด 1.1 เท่า */
+}
+@media  screen and (max-width: 768px){
+    .mobile{
+        display: none;
+    }
+    .menu-button{
+        display: block;
+        margin-top: 10px;
+    }
+    h1 {
+        font-size: 30px;
+        height: 15vh;
+    }
+    .tr1, .tr2 {
+        font-size:10px;
+    }
+}

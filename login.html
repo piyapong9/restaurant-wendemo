@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="logo">
+            <a href="index.html"><i class="fa-solid fa-store"></i></a>
+        </div>
+        <nav>
+            <ul class="sidebar">
+                <li onclick="hideSidebar()"><a href="#"><i class="fa-solid fa-xmark"></i></a></li>
+                <li><a href="index.html">HOME</a></li>
+                <li><a class="login" href="register.html">REGISTER</a></li>
+            </ul>
+            <ul>
+                <li><a class="mobile" href="index.html">HOME</a></li>
+                <li><a class="mobile" href="register.html">REGISTER</a></li>
+                <li class="menu-button" onclick="showSidebar()"><a href="#"><i class="fa-solid fa-bars"></i></a></li>
+            </ul>
+        </nav>
+    </div>
+    <div class="content-bg">
+        <div class="content">
+            <div class="header">
+                 LOGIN
+            </div>       
+            <div class="flex form-input">
+                <label class="header-form" for="username">Username</label>
+                <input class="form" id="username" name="username" type="text" placeholder="ชื่อผู้ใช้">
+            </div>
+            <div class="flex form-input">
+                <label class="header-form" for="password">Password</label>
+                <input class="form" id="password" name="password" type="password" placeholder="รหัสผ่าน">
+            </div>
+            
+            <div id="message" class="message"></div>
+    
+            <div class="center">
+                <button onclick="loginData()" class="button">
+                    เข้าสู่ระบบ
+                </button>
+            </div>
+            <div class="regis2">
+                <a href="register.html">สมัครสมาชิก</a>
+            </div>
+        </div>
+    </div>
+        <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+        <script src="login.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,259 @@
+@font-face {
+    font-family: 'Kanit';
+    src: url('./Kanit/Kanit-Regular.ttf');
+}
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none; /* ลบกลมๆหน้าข้อความ ใน nav */
+}
+body {
+    font-family: 'Kanit';
+    margin: 0; padding: 0; /* ลบ margin และ padding ของ body */
+    box-sizing: border-box; /* ทำให้การจัดการขนาดของ box ง่ายขึ้น */
+    outline: none; border: none; /* ลบเส้นขอบ */
+    text-decoration: none; /* ลบเส้นใต้ */
+    transition: .2s linear; /* ทำให้เอฟเฟกต์ลื่นไหล */
+}
+html{
+    font-size: 65%; /* ขนาดฟอนต์พื้นฐาน*/
+    scroll-behavior: smooth; /* ทำให้การเลื่อนลื่นไหล */
+    scroll-padding: 6rem; 
+    overflow-x: hidden; /* ป้องกันการเลื่อนในแนวนอน */
+}
+section{
+    padding: 20px;
+}
+.container {
+    position: relative;
+    margin: 0% auto;
+    display: flex;
+    justify-content: space-between; /* จัดเรียงให้มีระยะห่างเท่ากัน */ 
+}
+nav ul{
+    padding-top: 10px;
+    padding-right: 10px;
+    align-items: center;
+    display: flex;
+    font-size: 20px;
+    justify-content: flex-end; /* จัดให้ชิดขวา */
+}
+nav a{
+    color: #2C3930;
+    display: flex;
+    font-weight: 500;
+    flex-direction: column;
+    margin-left: 4px;
+    padding: 8px;
+    text-decoration: none;
+    text-align: center;
+    margin-right: 1rem;
+    transform: scale(1); /* ขนาดปกติ */
+    transition: transform 0.2s ease; /* ทำให้เอฟเฟกต์ลื่นไหล */
+}
+nav a:hover {
+    color: peru;
+    text-shadow: 0px 4px 6px rgba(56, 55, 55, 0.203);
+    transform: scale(1.1); /* ขยายขนาด 1.1 เท่า */
+}
+.sidebar{
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 250px;
+    z-index: 999; /* ทำให้ sidebar อยู่ด้านบนสุด */
+    background-color: rgba(255, 255, 255, 0.8); /* สีพื้นหลังโปร่งใส */
+    backdrop-filter: blur(10px); /* ทำให้พื้นหลังเบลอ */
+    box-shadow: 0px 4px 6px rgba(24, 24, 24, 0.135); /* เพิ่มเงา */
+    display: none;
+    flex-direction: column;
+    align-items: flex-start; /* จัดให้ชิดซ้าย */
+    justify-content: flex-start; /* จัดให้ชิดด้านบน */
+
+}
+.logo i{
+    display: inline-flex;
+    color: #2C3930;
+    font-size: 48px;
+    margin-bottom: 20px;
+    transform: scale(1);
+    transition: transform 0.2s ease; /* ทำให้เอฟเฟกต์ลื่นไหล */
+    padding: 10px 10px;
+    padding-bottom: 1px;
+}
+.logo i:hover {
+    color: peru;
+    transform: scale(1.1); /* ขยายขนาด 1.1 เท่า */
+    text-shadow: 0px 4px 6px rgba(48, 44, 44, 0.304);
+}
+.menu-button{
+    display: none;
+}
+
+.heading{
+    font-size: 3rem;
+    color: #2C3930;
+    text-align: center;
+    padding: 3.5rem;
+    margin: 2rem 0;
+    background:#ffdabb50;
+}
+.heading span{
+    color: #f29b53;
+}
+.menu .row{
+    display: flex;
+    align-items: center;
+    gap: 2rem; /* ระยะห่างระหว่างคอลัมน์ */
+    flex-wrap: wrap; /* ทำให้คอลัมน์เรียงกันในแนวนอน */
+    padding: 2rem 0;
+    padding-bottom: 3rem;
+}
+.menu .row .image-con{
+    flex: 1 1 40rem; /* กำหนดขนาดของคอลัมน์ */
+    position: relative;
+}
+.menu .row .image-con img{
+    width: 100%;
+    border: 1.5rem solid #fff;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.53); /* เพิ่มเงา */
+    height: 100vh;
+    object-fit: cover;
+}
+.menu .row .image-con img:hover{
+    transform: scale(1.01); /* ขยายขนาดเมื่อ hover */
+    transition: transform 0.3s ease-in-out; /* ทำให้เอฟเฟกต์ลื่นไหล */
+}
+.menu .row .image-con h3{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%); /* จัดให้อยู่กลางแนวตั้ง */
+    font-size: 3rem;
+    text-align: center;
+    color: #ffcfb3c9;
+    width: 100%;
+    padding: 1rem 2rem;
+}
+.menu .row .image-con .bsd{
+    position: absolute; 
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 3rem;
+    text-align: center;
+    color: #faf1e6f6;
+    width: 100%;
+    padding: 1rem 2rem;
+}
+.menu .row .image-con .bs-ds{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 3rem;
+    text-align: center;
+    color: #ffedfae4;
+    width: 100%;
+    padding: 1rem 2rem;
+}
+.menu .row .content2{
+    flex: 1 1 40rem;
+    padding: 3rem;
+}
+.menu .row .content2 h3{
+    font-size: 3rem;
+    color: #2C3930;
+}
+.menu .row .content2 p{
+    font-size: 1.5rem;
+    color: #2C3930;
+    padding: 0.5rem 0; 
+    padding-top: 1rem;
+    line-height: 1.5; /* ระยะห่างระหว่างบรรทัด */
+}
+.image-row {
+    display: flex; /*จัดเรียงรูปภาพในบรรทัดเดียวกัน */
+    gap: 30px; /* ระยะห่างระหว่างรูปภาพ */
+    margin-top: 30px; /* เพิ่มระยะห่างด้านบน */
+    margin-bottom: 30px; /* เพิ่มระยะห่างด้านล่าง */
+}
+.other-image {
+    width: 30%; /* กำหนดความกว้างของรูปภาพ */
+    border-radius: 0.5rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.53); /* เพิ่มเงา */
+    height: 30vh; /* ปรับความสูงอัตโนมัติตามสัดส่วน */
+    object-fit: cover; /* ทำให้รูปภาพไม่บิดเบี้ยว */
+}
+.other-image:hover {
+    transform: scale(1.05); /* ขยายขนาดเมื่อ hover */
+    transition: transform 0.3s ease-in-out; /* ทำให้เอฟเฟกต์ลื่นไหล */
+}
+.other-image-m {
+    width: 50%; /* กำหนดความกว้างของรูปภาพ */
+    border-radius: 0.5rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.53); /* เพิ่มเงา */
+    height: 30vh; /* ปรับความสูงอัตโนมัติตามสัดส่วน */
+    object-fit: cover; /* ทำให้รูปภาพไม่บิดเบี้ยว */
+}
+.other-image-m:hover {
+    transform: scale(1.05); /* ขยายขนาดเมื่อ hover */
+    transition: transform 0.3s ease-in-out; /* ทำให้เอฟเฟกต์ลื่นไหล */
+}
+
+.social-icons{
+    font-size: 5rem;
+    display: flex;
+    justify-content: center; /* จัดกลาง */
+    align-items: center; /* จัดกลาง */
+    gap: 5rem;
+    margin-top: 2rem;
+}
+.social-icons i{
+    display: inline-flex;
+    color: #2C3930;
+    font-size: 48px;
+    margin-bottom: 20px;
+    transform: scale(1);
+    transition: transform 0.2s ease; /* ทำให้เอฟเฟกต์ลื่นไหล */
+    padding: 10px 10px;
+    padding-bottom: 1px;
+}
+.social-icons i:hover {
+    color: peru;
+    transform: scale(1.1); /* ขยายขนาด 1.1 เท่า */
+    text-shadow: 0px 4px 6px rgba(48, 44, 44, 0.304);
+}
+
+
+@media screen and (max-width: 768px) {
+    html{
+        font-size: 50%;
+    }
+    section{
+        padding: 2rem;
+    }
+    .heading{
+        font-size: 3rem;
+    }
+    .social-icons {
+        font-size: 2rem;
+        gap: 3rem;
+        flex-direction: column; /* เปลี่ยนการจัดเรียงเป็นแนวตั้ง */
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .mobile{
+        display: none;
+    }
+    .menu-button{
+        display: block;
+        margin-top: 10px;
+    }
+    .header2 h1{
+        font-size: 50px;
+    }
+    .header2 p{
+        font-size: 15px;
+    }
+}
